@@ -137,7 +137,7 @@ The InnoDB Purge Analysis is a composite subsection within the "InnoDB Engine & 
 
 The InnoDB Purge Analysis includes:
 
-1. **Understanding Purge** - An informational box explaining what InnoDB purge does and why it matters, with a link to the [AWS Database Blog article on InnoDB History List Length](https://aws.amazon.com/blogs/database/reduce-downtime-with-amazon-rds-mysql-by-avoiding-innodb-history-list-length-growth/).
+1. **Understanding Purge** - An informational box explaining what InnoDB purge does and why it matters, with a link to the [AWS Database Blog post "Achieve a high-speed InnoDB purge on Amazon RDS for MySQL and Amazon Aurora MySQL"](https://aws.amazon.com/blogs/database/achieve-a-high-speed-innodb-purge-on-amazon-rds-for-mysql-and-amazon-aurora-mysql/).
 
 2. **Purge Thread Activity** - Shows the current state of purge threads including thread ID, name, type, and state.
 
